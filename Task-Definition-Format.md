@@ -1,4 +1,5 @@
-## Task Definition Format
+# Task Definition Format
+
 ### 基本信息
 ```JSON
 {
@@ -28,7 +29,7 @@
 {
   "links": [{
     "comments":"需要跟踪的链接, should be <a> Tag",
-    "urls": ["需要处理的URL Pattern"],
+    "urlPatterns": ["链接的URL Pattern"],
     "selector": {},
     "request":{}
   }]
@@ -39,7 +40,7 @@
 {
   "targets": [{ 
     "comments": "目标定义",
-    "urls": ["目标URL(Pattern)"],
+    "urlPatterns": ["目标URL Pattern"],
     "selector":{},
     "request": {},
     "attr": ["text"]
@@ -90,8 +91,8 @@
 程序的默认变量.
 
 |Name|Remark|
-|:--:|:----:|
+|:---|:-----|
 |${TASK_NAME}|任务名称|
 |${TASK_DESCRIPTION}|任务描述|
 |${TASK_VERSION}|任务文件格式版本|
-|${TASK_USERAGENT}|任务文件格式版本|
+|${TASK_USERAGENT}|默认用户请求代理|
