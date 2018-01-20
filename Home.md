@@ -4,9 +4,16 @@
 FRIDAY是一个分布式的爬虫框架. 它根据用户自定义的任务文件结合不同的任务参数来收集数据.
 
 ## TOC
-* [Merits](merit.md)
-* [Modules](modules.md)
-* [Task Definition Format](Task-definition-format.md)
+* [Merits](merits)
+* [Modules](modules)
+* [Task Definition Format](Task-definition-format)
+
+## Pre-Requisites
+* Kafka
+* Spring Boot/Data/Batch/Integration
+* Cassandra(as Persistence Database)
+* Redis(as Cache)
+* MySQL(as Task Management Database)
 
 
 ## Terminology

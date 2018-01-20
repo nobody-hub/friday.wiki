@@ -4,11 +4,12 @@
 {
   "name": "任务名称",
   "description": "任务描述",
-  "version":1.0,
+  "version":"任务版本",
   "userAgent": "FRIDAY",
   "entrance":{},
   "links":[],
-  "targets":[]    
+  "targets":[],
+  "fmtVersion": 1.0
 }
 ```
 ### 入口
@@ -26,9 +27,9 @@
 ```JSON
 {
   "links": [{
-    "comments":"需要跟踪的链接",
+    "comments":"需要跟踪的链接, should be <a> Tag",
+    "urls": ["需要处理的URL Pattern"],
     "selector": {},
-    "filter":{},
     "request":{}
   }]
 }
@@ -38,9 +39,10 @@
 {
   "targets": [{ 
     "comments": "目标定义",
+    "urls": ["目标URL(Pattern)"],
     "selector":{},
     "request": {},
-    "filter":{}
+    "attr": ["text"]
   }]
 }
 ```
@@ -53,7 +55,7 @@
     "method": "GET",
     "version": "HTTP/1.1",
     "header": {},
-    "requestBody":""   
+    "requestBody":""
   }
 }
 ``` 
@@ -75,17 +77,8 @@
 {
   "selector": {    
     "css": "css-selector",
-    "json": "jsonpath"
-  }
-}
-```
-
-### 过滤器
-```JSON
-{
-  "filter": {
-    "allow": ["允许的URL Pattern"],
-    "ignore": ["忽略的URL Pattern"]
+    "json": "access json object property",
+    "xpath": "xpath-selector"
   }
 }
 ```
