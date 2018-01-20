@@ -1,5 +1,7 @@
 # Task Definition Format
 
+## 文件格式定义
+
 ### 基本信息
 ```JSON
 {
@@ -96,3 +98,6 @@
 |${TASK_DESCRIPTION}|任务描述|
 |${TASK_VERSION}|任务文件格式版本|
 |${TASK_USERAGENT}|默认用户请求代理|
+
+## 参考
+1. 一个用Python写的爬虫, 同样适用JSON文件格式来定义任务: https://github.com/princehaku/pyrailgun
