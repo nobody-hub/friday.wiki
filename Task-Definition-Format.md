@@ -1,5 +1,3 @@
-# Task Definition Format
-
 ## 文件格式定义
 
 ### 基本信息
