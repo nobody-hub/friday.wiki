@@ -1,5 +1,5 @@
 ## System Diagram
-![Diagram](https://www.draw.io/#G1uFGN4G_BX9lYw5QwDpr60PK2rEJOeFlz)
+[Diagram](https://www.draw.io/#G1uFGN4G_BX9lYw5QwDpr60PK2rEJOeFlz)
 
 ### 任务定义生成模块
 使用浏览器插件来记录用户在网页上的操作并且将其转换为任务定义文件格式.
