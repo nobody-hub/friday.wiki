@@ -7,32 +7,20 @@
   "description": "任务描述",
   "version":"任务版本",
   "userAgent": "FRIDAY",
-  "entrance":{},
+  "entrances":[],
   "links":[],
-  "targets":[],
-  "fmtVersion": 1.0
-}
-```
-### 入口
-描述如何开始任务
-```JSON
-{
-  "entrance": { 
-    "comments": "任务入口定义",
-    "url":"入口URL"    
-  }
+  "targets":[]
 }
 ```
 
 ### 链接
 ```JSON
 {
-  "links": [{
+  "link": {
     "comments":"需要跟踪的链接, should be <a> Tag",
-    "urlPatterns": ["链接的URL Pattern"],
-    "selector": {},
+    "urlPatterns": "链接的URL Pattern",
     "request":{}
-  }]
+  }
 }
 ```
 ### 兴趣点
@@ -41,8 +29,7 @@
   "targets": [{ 
     "comments": "目标定义",
     "urlPatterns": ["目标URL Pattern"],
-    "selector":{},
-    "request": {},
+    "selector":[{}],
     "attr": ["text"]
   }]
 }
