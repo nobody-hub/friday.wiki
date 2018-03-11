@@ -4,70 +4,44 @@
 ```JSON
 {
   "name": "任务名称",
+  "taskType": "任务类型",
   "description": "任务描述",
   "version":"任务版本",
   "userAgent": "FRIDAY",
-  "entrances":[],
+  "entranceUrls":[],
   "links":[],
-  "targets":[]
+  "selectors":[]
 }
 ```
 
-### 链接
+### 链接(Link)
 ```JSON
 {
-  "link": {
-    "comments":"需要跟踪的链接, should be <a> Tag",
-    "urlPatterns": "链接的URL Pattern",
-    "request":{}
-  }
+  "urlPatterns": "链接的URL Pattern",
+  "selector": "选取目标链接",
+  "request":{}
+  
 }
 ```
-### 兴趣点
+### 选择器(Selector)
 ```JSON
-{
-  "targets": [{ 
-    "comments": "目标定义",
-    "urlPatterns": ["目标URL Pattern"],
-    "selector":[{}],
-    "attr": ["text"]
-  }]
+{ 
+  "type": "选取目标的类型",
+  "urlPattern": "目标URL Pattern",
+  "selector":"选择器内容",
+  "attr": ["选择内容的属性(仅HTML)"]
+
 }
 ```
 
-### 请求
+### 请求(Request)
 
 ```JSON
 {
-  "request" : {
-    "method": "GET",
-    "version": "HTTP/1.1",
-    "header": {},
-    "requestBody":""
-  }
-}
-``` 
+  "method": "HTTP请求方法",
+  "header": {},
+  "requestBody":""
 
-### HTTP Header 设定
-
-```JSON
-{
-  "header": {
-    "comments": "HTTP Header设定",
-    "cookie":"value=abc",
-    "contentType": "text/html"
-  }
-}
-```
-
-### 选择器
-```JSON
-{
-  "selector": {    
-    "css": "css-selector",
-    "json": "access json object property",
-    "xpath": "xpath-selector"
-  }
 }
 ```
 
